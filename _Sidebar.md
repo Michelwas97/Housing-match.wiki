@@ -1,6 +1,6 @@
 # Project Tech
 ## Team setup
-* [:page_facing_up: Job stories](https://github.com/Michelwas97/Housing-match/wiki/Jobstories)
+* [:page_facing_up: Job stories](https://github.com/Michelwas97/Housing-match/wiki/Job-stories)
 * [:dart: Requirements list](https://github.com/Michelwas97/Housing-match/wiki/Requirements)
 * [:scroll: UI design](https://github.com/Michelwas97/Housing-match/wiki/UI-design)
 ## Configuration
