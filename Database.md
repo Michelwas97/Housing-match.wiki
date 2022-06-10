@@ -1,5 +1,5 @@
 # Database :floppy_disk:
-For my liking app I need to be able to store several kinds of data into a database. The database that I am going to use is [MongoDB](https://www.mongodb.com/what-is-mongodb).
+For the housing match we need to be able to store several kinds of data into a database. The database that I am going to use is [MongoDB](https://www.mongodb.com/what-is-mongodb).
 
 >MongoDB is a document database with the scalability and flexibility that you want with the querying and indexing that you need - MongoDB
 
