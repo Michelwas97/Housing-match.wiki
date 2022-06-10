@@ -13,7 +13,5 @@
 * [:classical_building: Templating](https://github.com/Michelwas97/Housing-match/wiki/Templating)
 * [:floppy_disk: Database](https://github.com/Michelwas97/Housing-match/wiki/Database)
 ## Client side
-* [:bike: Progressive enhancement](https://github.com/Michelwas97/Housing-match/wiki/Progressive-enhancement)
-* [Api](https://github.com/Michelwas97/Housing-match/wiki/Api)
 ## Meta
 * [:receipt: Resources](https://github.com/Michelwas97/Restaurant-picker/wiki/Resources)
