@@ -2,7 +2,7 @@
 
 Linters are automated tools that help you debug your code and prevent issues. They scan the source code for common programmatic and stylistic errors, upon which they will send you a report back on how to fix them.
 
-Using a linter will improve your code quality and makes sure your  code is readable and easy to maintain. So, for my project I looked at the followingJavascript linters and wrote down their pros and cons:
+Using a linter will improve your code quality and makes sure your  code is readable and easy to maintain. So, for our project we looked at the following Javascript linters and wrote down their pros and cons:
 
 ## ES lint
 
@@ -31,7 +31,7 @@ Supports libraries such as jQuery, QUnit, NodeJS, Mocha |
 Supports basic ES6 | Doesnt support React (which does not matter much for me as it isn't used in this project.)
 
 ## My choice
-My choice here is definetly eslint, not only do most people speak highly about it. It also has very good documentation which helps me to understand it quite well. What I like best about the eslint is the fact it creates a .eslintrc.json file that has all the configuration u set up which then can be shared easily between colleagues.
+Our choice here is definetly eslint, not only do most people speak highly about it. It also has very good documentation which helps me to understand it quite well. What I like best about the eslint is the fact it creates a .eslintrc.json file that has all the configuration u set up which then can be shared easily between colleagues.
 
 ## Formatters
-As for formatters I already used Prettier because of my former study of ICT. As for researching the difference I noticed that Prettier has more options regarding configuration.
+As for formatters we all already used Prettier because of either classmates or friends
