@@ -17,7 +17,7 @@ Therefore it is mandatory that when working on the project you always checkout t
 
 To create a new branch in Git use the following line of code:
 ~~~
-git checkout "feature-[branchName]"
+git checkout -b "feature-[branchName]"
 ~~~
 
 After testing feature branch please merge the feature branch with the development branch.
