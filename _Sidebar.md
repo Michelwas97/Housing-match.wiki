@@ -12,6 +12,9 @@
 ## Server side
 * [:classical_building: Templating](https://github.com/Michelwas97/Housing-match/wiki/Templating)
 * [:floppy_disk: Database](https://github.com/Michelwas97/Housing-match/wiki/Database)
-## Client side
+## Topics
+* [Chelsey topic](https://github.com/Michelwas97/Housing-match/wiki/Chelsey-topic)
+* [Zaid topic](https://github.com/Michelwas97/Housing-match/wiki/Zaid-topic)
+* [Michel Topic](https://github.com/Michelwas97/Housing-match/wiki/Michel-Topic)
 ## Meta
 * [:receipt: Resources](https://github.com/Michelwas97/Restaurant-picker/wiki/Resources)
