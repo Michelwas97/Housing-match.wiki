@@ -26,7 +26,8 @@ Promises kunnen ook gebruikt worden in een async/await functie. Hierbij zet je d
 
 ## Sources
 
-https://nodejs.org/en/knowledge/errors/what-is-the-error-object/ 
-https://stackify.com/node-js-error-handling/ 
-https://javascript.info/promise-error-handling 
-https://www.honeybadger.io/blog/errors-nodejs/ 
+https://nodejs.org/en/knowledge/errors/what-is-the-error-object/  
+https://stackify.com/node-js-error-handling/   
+https://javascript.info/promise-error-handling   
+https://www.honeybadger.io/blog/errors-nodejs/   
+
