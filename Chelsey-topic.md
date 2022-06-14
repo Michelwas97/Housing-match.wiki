@@ -9,12 +9,14 @@ Het juist behandelen van een error is belangrijk, omdat dit de user experience e
 
 ### Error object:
 Het error object is een ingebouwd Nodejs object, waaruit je handige informatie kan halen, in het geval van een error. Wanneer je de error.stack bijvoorbeeld logt, kun je zien waardoor de error komt en waar deze gecreëerd is. Ook kun je het error object zelf een error message geven. Een error object wordt gecombineerd met ‘throw’. Dit betekent dat wanneer de code gelezen wordt en Javascript het woord throw ziet, het gelijk stopt met uitvoeren. 
-Meestal wordt de error/throw gebruikt samen met de try/catch. Dit komt omdat wanneer je een error throw, je deze moet opvangen. Anders kan deze de hele server stoppen. 
+Meestal wordt de error/throw gebruikt samen met de try/catch. Dit komt omdat wanneer je een error throw, je deze moet opvangen. Anders kan deze de hele code stoppen.  
 
-Met try: probeer je de functie die je wilt uitvoeren, dit is waar de mogelijke error kan voorkomen. Wanneer er een error is wordt deze dus opgevangen door de catch. De catch krijgt dan vaak een throw error. 
+In de try wrapper probeer je de functie die je wilt uitvoeren, dit is waar de mogelijke error kan voorkomen. Wanneer er een error is wordt deze dus opgevangen door de catch. De catch krijgt dan de throw error, met een actie of een console log. 
 
 ### Promises:
-Wanneer je werkt met promises maak je gebruik van een promise chain. Wanneer er bij een van de promises een fout optreed, wordt er gecheckt voor de dichtstbijzijnde fouten handler. Deze, .catch,  kan overal in de chain staan. Deze methode lijkt erg op de try/catch methode. 
+Wanneer je werkt met promises maak je gebruik van een promise chain. Wanneer er bij een van de promises een fout optreed, wordt er gecheckt voor de dichtstbijzijnde fouten handler. Deze, .catch, kan overal in de chain staan. Deze methode lijkt erg op de try/catch methode, maar dan in een chain. 
+
+Promises kunnen ook gebruikt worden in een async/await functie. Hierbij zet je de parameters (resolve, reject). Wanneer er een error is, reject hij met het error object. Wanneer het goed gaat resolve je met het resultaat dat daarna gebruikt kan worden. 
 
 <br>
 
