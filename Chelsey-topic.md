@@ -20,6 +20,10 @@ Promises kunnen ook gebruikt worden in een async/await functie. Hierbij zet je d
 
 <br>
 
+## Error handling in de Housing-match app
+
+
+
 ## Sources
 
 https://nodejs.org/en/knowledge/errors/what-is-the-error-object/ 
