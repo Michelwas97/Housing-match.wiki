@@ -2,7 +2,7 @@
 
 ## Waarom is het belangrijk?
 Het juist behandelen van een error is belangrijk, omdat dit de user experience enorm verbeterd. Wanneer er een fout optreed en de gebruiker krijgt alleen een vage foutmelding, of helemaal niks te zien, is dit niet erg nuttig. Ook is het beter voor de prestatie van de app.
- 
+
 <br>
 
 ## Soorten error handling:
@@ -20,9 +20,11 @@ Promises kunnen ook gebruikt worden in een async/await functie. Hierbij zet je d
 
 <br>
 
-## Error handling in de Housing-match app
+## Error handling in de app
 
+### Standaard form validation
 
+In de login en registreren pagina's zit standaard form validatie. Dit komt van HTML zelf. Wanneer je bij je form input de type op 'email' zet, herkent HTML dit. HTML gaat hierdoor kijken naar of in het veld een tekst met een @ er in wordt gevuld. Als dit niet zo is, krijg je een berichtje 'Gebruik een @ in het e-mailadres.' Wanneer je het wachtwoord veld de type 'password' geeft, wordt het wachtwoord standaard weergegeven als stipjes, of obscured text zoals HTML dat zelf noemt. Deze types aan de input geven zijn een makkelijke manier om standaard validatie toe te voegen, en de gebruiker veel tijd te besparen. 
 
 ## Sources
 
