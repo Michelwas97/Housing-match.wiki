@@ -1,9 +1,11 @@
-# Restaurant app Job Stories :computer:
-I have chosen to focus on the matching system part of the matching application for the first few weeks. The Assignment about the job stories was about creating job stories for the complete application and later I had to decide which story/feature I would build. As I am documenting my progress whilst already knowing which part it is I will still document my created job stories.
+# House Matching job stories :computer:
+We have chosen to focus on the matching system part of the matching application for the first few weeks. The assignment about the job stories was about creating job stories for the complete application and later we had to decide which features we were going to merge and build. 
 
-1. The user wants to be able to use the app. To be able to use the app the user needs to be able to create an account in which he saves his firstname, lastname, email, birthdate and password. After that the user needs to login using his email and password.
-2. The user wants to be able to fill in preferences to narrow down his searches when browsing through restaurants.
-3. The user wants to be able to find a restaurant where his/hers favorite food is served, the user will accomplish this feature by browsing restaurants.
-4. The user wants to remove a restaurant because the restaurant person does not fit the users preferences anymore. The user will be able to remove restaurants at the "favorites" page.
+1. When i'm looking for a house, i want to be able to fill in my preferences, so i can narrow down my searches. 
+2. When i'm using the matching app, i want to be able to create or log into an account, so i can save my preferences.
+3. When i'm using the matching app, i want to be able to create an account, so i can save the houses that i like most.
+4. When i filled in my preferences for a house, i want to see a house that fits the description, so i can decide if it is a match.
+5. When i match with a house, i want to see all the details, so i can decide if it really is a match for me. 
 
-After finishing the the job stories down we immediatly figured out that we wanted to work on the project as soon as possible so we started giving each other jobs.
+After finishing the job stories down we immediately figured out that we wanted to work on the project as soon as possible so we started giving each other jobs to do.
+
