@@ -1,7 +1,7 @@
 # Error handling
 
 ## Waarom is het belangrijk?
-Het juist behandelen van een error is belangrijk, omdat dit de user experience enorm verbeterd. Wanneer er een fout optreed en de gebruiker krijgt alleen een vage foutmelding, of helemaal niks te zien, is dit niet erg nuttig. Ook is het beter voor de prestatie van de app.
+Het juist behandelen van een error is belangrijk, omdat dit de user experience enorm verbeterd. Wanneer er een fout optreed en de gebruiker krijgt  helemaal niks te zien, is dit niet erg nuttig. Ook is het beter voor de prestatie van de app.
 
 <br>
 
