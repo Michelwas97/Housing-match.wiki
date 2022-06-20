@@ -1,1 +1,1 @@
-# Michel topic
+# Passport & remodeling the database and backend to mongoose & Using password hashing
