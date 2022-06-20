@@ -45,7 +45,21 @@ Zodra de user gevonden is moet de user geserialized en gedeserialized worden.
 ### De deserializeUser functie
 In de deserializeUser functie wordt de daadwerkelijk user uit de database opgehaald aan de hand van de user.id key vanuit de serialize user functie. ```User.findById(id, function(err, user){done(err, user)})```
 
+Tot slot is er nog een daadwerkelijke authenticate call die er uit ziet als volgt:
+~~~
+const authenticateUser = async (req, res, next) => {
 
+  passport.authenticate('local', {
+    successRedirect: '/filter',
+    failureRedirect: '/login'
+  })(req, res, next);
+};
+~~~
+In deze functie wordt de user daadwerkelijk geauthenticate en gestored in de session. Als de login foutief afloopt wordt de gebruiker terug geleid naar de login pagina, anders gaat diegene verder met de applicatie flow.
+### Sources
+* [Very helpfull stackoverflow topic about serialize and deserialize](https://stackoverflow.com/questions/27637609/understanding-passport-serialize-deserialize)
+* [Passport documentation](https://www.passportjs.org/docs/)
+* [Youtube tutorial](https://www.youtube.com/watch?v=mAOxWf36YLo&t=545s)
 
 
 
