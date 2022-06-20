@@ -7,7 +7,8 @@
 * [:chart_with_upwards_trend: Git Strategy ](https://github.com/Michelwas97/Housing-match/wiki/Git)
 * [:wrench: Linters & Formatters](https://github.com/Michelwas97/Housing-match/wiki/Linters-&-Formatters)
 * [:cloud: Deployment](https://github.com/Michelwas97/Housing-match/wiki/Deployment)
-* [:mortar_board: Optimisation](https://github.com/Michelwas97/Housing-match/wiki/Optimisation)
+## Optimisation
+* [:mortar_board: Lazy Load](https://github.com/Michelwas97/Housing-match/wiki/Optimisation)
 * [:art: SASS](https://github.com/Michelwas97/Housing-match/wiki/Sass)
 ## Server side
 * [:classical_building: Templating](https://github.com/Michelwas97/Housing-match/wiki/Templating)
