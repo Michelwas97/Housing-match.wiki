@@ -24,5 +24,5 @@ Pros | Cons
 As it is used quite a bit one can easily grab inspiration of the internet | Hard to ready documentation though
 Quite easy to read, syntax has nice readability | Editors don't really support the engine very good in terms of extensions
 
-As for our choice we sticked with what school recommended and what we have been using.
+As for our choice we sticked with what school recommended. By coincidence we were all already using EJS, so we sticked with it.
 
