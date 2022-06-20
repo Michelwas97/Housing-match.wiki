@@ -10,6 +10,7 @@
 ## Optimisation
 * [:mortar_board: Lazy Load](https://github.com/Michelwas97/Housing-match/wiki/Optimisation)
 * [:art: SASS](https://github.com/Michelwas97/Housing-match/wiki/Sass)
+* [Shortened Code](https://github.com/Michelwas97/Housing-match/wiki/Shortened-code)
 ## Server side
 * [:classical_building: Templating](https://github.com/Michelwas97/Housing-match/wiki/Templating)
 * [:floppy_disk: Database](https://github.com/Michelwas97/Housing-match/wiki/Database)
