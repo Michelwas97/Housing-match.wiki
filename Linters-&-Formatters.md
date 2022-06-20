@@ -26,7 +26,7 @@ Configurable through configuration file (json/yaml/js), Easily shareable file so
 
 ## Our choice
 
-Our choice here is definetly Eslint. This is because not only do most people speak highly about it, it also has very good documentation, which makes it easy to use. What we like best about the Eslint is the fact it creates a .eslintrc.json file that has all the configuration you set up, which then can be shared easily between us as a team, and that we can edit to what we like. StandardJs does not have configuration so you're stuck with what the linter says to do.  
+Our choice here is definitely Eslint. This is because not only do most people speak highly about it, it also has very good documentation, which makes it easy to use. What we like best about the Eslint is the fact it creates a .eslintrc.json file that has all the configuration you set up, which then can be shared easily between us as a team, and that we can edit to what we like. StandardJs does not have configuration so you're stuck with what the linter says to do.  
 
 
 ## Formatters
