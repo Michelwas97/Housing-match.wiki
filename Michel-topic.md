@@ -42,7 +42,7 @@ Zodra de user gevonden is moet de user geserialized en gedeserialized worden.
 * ```passport``` voegt vervolgens de object ```req.session.passport``` toe aan de ```req.session```.
 * Dus waar het uiteindelijk op neer komt is dat de functie ```serializeUser()``` een authenticated user object ontvangt van de strategy en deze koppelt aan de req.session.
 
-### de deserializeUser functie
+### De deserializeUser functie
 In de deserializeUser functie wordt de daadwerkelijk user uit de database opgehaald aan de hand van de user.id key vanuit de serialize user functie. ```User.findById(id, function(err, user){done(err, user)})```
 
 
