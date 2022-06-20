@@ -8,7 +8,7 @@
 * [:wrench: Linters & Formatters](https://github.com/Michelwas97/Housing-match/wiki/Linters-&-Formatters)
 * [:cloud: Deployment](https://github.com/Michelwas97/Housing-match/wiki/Deployment)
 * [:mortar_board: Optimisation](https://github.com/Michelwas97/Housing-match/wiki/Optimisation)
-* [💄 SASS](https://github.com/Michelwas97/Housing-match/wiki/Sass)
+* [:art: SASS](https://github.com/Michelwas97/Housing-match/wiki/Sass)
 ## Server side
 * [:classical_building: Templating](https://github.com/Michelwas97/Housing-match/wiki/Templating)
 * [:floppy_disk: Database](https://github.com/Michelwas97/Housing-match/wiki/Database)
