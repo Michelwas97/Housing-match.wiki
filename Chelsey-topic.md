@@ -29,7 +29,7 @@ If/else is een conditional statement. Je voert een functie uit wanneer wat in he
 
 ### Standaard form validation
 
-In de login en registreren pagina's zit standaard form validatie. Dit komt van HTML zelf. Wanneer je bij je form input de type op 'email' zet, herkent HTML dit. HTML gaat hierdoor kijken naar of in het veld een tekst met een @ er in wordt gevuld. Als dit niet zo is, krijg je een berichtje 'Gebruik een @ in het e-mailadres.'   
+In de login en registreren pagina's zit standaard form validatie. Deze checkt of de velden van het formulier wel ingevuld zijn, en of de user nog niet bestaat. Wanneer de velden niet ingevuld zijn of de user al bestaat krijg je een error, en dan zul je andere waarden moeten proberen. 
 
 Wanneer je het wachtwoord veld de type 'password' geeft, wordt het wachtwoord standaard weergegeven als stipjes, of obscured text zoals HTML dat zelf noemt. Deze types aan de input geven zijn een makkelijke manier om standaard validatie toe te voegen, en de gebruiker veel tijd te besparen. 
 
