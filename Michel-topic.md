@@ -118,11 +118,13 @@ const houseSchema = new Schema({
     }
 });
 ~~~
+Na het uitdenken en schrijven van de ```Schema's``` moeten deze geëxporteerd worden afhankelijk van hoeveel schema's er zijn moet er met een ```,```  de schemas gescheiden worden zoals: ```module.exports = { User, House }```. Na het exporteren van de schema's moeten deze daar waar zij gebruikt gaan worden gerequired worden met brackets ```const { House } = require("../models/schemas");```, het nut van deze brackets zijn dat je de functies zonder dot notatie los kan aanroepen.
 
 ### Sources
-* [Very helpfull stackoverflow topic about serialize and deserialize](https://stackoverflow.com/questions/27637609/understanding-passport-serialize-deserialize)
+* [Stackoverflow explanation serialize and deserialize](https://stackoverflow.com/questions/27637609/understanding-passport-serialize-deserialize)
 * [Passport documentation](https://www.passportjs.org/docs/)
 * [Youtube tutorial](https://www.youtube.com/watch?v=mAOxWf36YLo&t=545s)
+* [Stackoverflow explanation curly braces in require](https://stackoverflow.com/questions/38660022/curly-brackets-braces-in-node-js-require-statement)
 
 
 
