@@ -1,3 +1,5 @@
+# Optimalisering van backend en frontend code
+
 Aller eerst wilde ik voor onze applicatie de logica zo goed mogelijk krijgen. Eerst werden huizen gefilterd op basis van een aangemaakte nep user waar de de stad en budget waarde in zat. De huizen werden gefilterd door de stad waarde van de user gelijk te krijgen met de waarde van een huis en of de req.budget gelijk of hoger dan de prijs waarde was van een huis.
 ### Oude voorbeeld
 ~~~
@@ -114,4 +116,5 @@ const searchHouses = async (req, res) => {
   }
 ~~~
 Om deze optimalizatie mogelijk te maken heb ik daarvoor een register en login systeem gemaakt door middel van mongoose, passport en express session.
+
 
