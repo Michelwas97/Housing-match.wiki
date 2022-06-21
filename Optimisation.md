@@ -3,7 +3,7 @@
 Each of the team member has added some sort of optimisation to the House-matching site. The optimisations will be explained here. 
 
 
-## Chelsey Lazy Loading
+## Lazy Loading
 
 Lazy Loading
 
@@ -17,5 +17,7 @@ Waar je wel op moet letten als je deze methode gebruikt, is de vormgeving van de
 
 Om dit op te lossen moet je de afbeeldingen een vaste hoogte/breedte geven. Zo kan de pagina al rekening houden met de grootte van de afbeelding en verspringt er niks. 
 
-Ik wil lazy loading toepassen bij: (vul aan)
-want: (vul aan)
+Lazy loading wordt toegepast op elke pagina, omdat elke pagina afbeeldingen bevat.
+
+
+Door: Chelsey.
