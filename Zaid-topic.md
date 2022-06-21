@@ -22,12 +22,14 @@ If you've completed these steps then congratulation! Your file compression is do
 
 <img width="845" alt="Schermafbeelding 2022-06-21 om 20 32 35" src="https://user-images.githubusercontent.com/70577787/174872896-7a8987b5-3fe2-4854-880c-4e8fb3450e00.png">
 
+### How to check if the module functions
+
+If you click on one of your requests, you can check if the response header includes (content-encoding: gzip). The presence of this header as well as the decreased payload size, is how we can tell if the compression was applied to a response.
+
+<img width="1360" alt="Schermafbeelding 2022-06-21 om 02 08 41" src="https://user-images.githubusercontent.com/70577787/174691230-67783852-2ac7-4ac6-9365-8362a241338c.png">
 
 ## What does it do?
-The compression module doesn't compress any media files, like images. It only compresses the HTML and CSS. 
-
-### gzip encoded 
-<img width="1360" alt="Schermafbeelding 2022-06-21 om 02 08 41" src="https://user-images.githubusercontent.com/70577787/174691230-67783852-2ac7-4ac6-9365-8362a241338c.png">
+The compression module doesn't compress any media files, like images. It only compresses the HTML and CSS. In the screenshots you can see the results of the compression by comparing the file sizes. 
 
 ### Before compression
 <img width="1354" alt="Schermafbeelding 2022-06-21 om 02 03 33" src="https://user-images.githubusercontent.com/70577787/174690806-6b37ffe2-db9d-4d86-96fe-bbda4011f165.png">
