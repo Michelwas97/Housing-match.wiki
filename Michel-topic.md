@@ -55,7 +55,70 @@ const authenticateUser = async (req, res, next) => {
   })(req, res, next);
 };
 ~~~
-In deze functie wordt de user daadwerkelijk geauthenticate en gestored in de session. Als de login foutief afloopt wordt de gebruiker terug geleid naar de login pagina, anders gaat diegene verder met de applicatie flow.
+In deze functie wordt de user daadwerkelijk geauthenticate en gestored in de session. Als de login foutief afloopt wordt de gebruiker terug geleid naar de login pagina, anders gaat diegene verder met de applicatie flow. Tot slot heeft Zaid als optimalisatie een isLoggedin en een notLoggedin functie geschreven, deze functies geeft hij mee aan de get routes om te controleren of er daadwerkelijk iemand ingelogd is. De reden hiervoor is omdat alle functionaliteiten naast de home, register en login pagina bestemd zijn voor een ingelogde gebruiker.
+
+# Mongoose
+Door middel van mongoose heb ik de database gemodeleerd, voor dat ik hier verder uitleg over geen wil ik kort mededelen dat ik ondanks er nog geen huizen worden toegevoegd via de applicatie er wel al functionaliteit voor heb geschreven. De reden hiervoor is dat mocht er uiteindelijk een route voor gemaakt worden diegenen hoeft dan alleen de housecontroller binnen te halen en de functie in de post method aan te roepen.
+
+## Schema's en modules
+Omdat MongoDB een non-relational database is ontvangt MongoDB alles wat je er naar toestuurd ongeacht hoe het gestructureerd is. MongoDB heeft documenten per collection. Door mongoose te gebruiken in combinatie met MongoDB kan er structuur en zelfs relaties gemaakt worden tussen collections zoals een relational database ook zou doen. Het relatie gedeelte ging mij niet goed af maar het maken van structuur was erg fijn voor de logica in mijn hoofd.
+
+### User Schema
+~~~
+const userSchema = new Schema({
+    username: {
+        type: String,
+        required: [true, `Vul asltublieft een username in.`]
+    },
+    password: {
+        type: String,
+        required: [true, `Vergeet niet uw gewenste wachtwoord in te voeren.`]
+    },
+    preferences: {
+        stad: String,
+        budget: Number
+    },
+    refreshToken: String
+},{
+    collection: 'users'
+}, {
+    toJSON: {
+        virtuals: true
+    }
+});
+~~~
+### House schema
+~~~
+const houseSchema = new Schema({
+    prijs: {
+        type: Number,
+        required: [true, `Vul asltublieft de prijs in.`]
+    },
+    naam: {
+        type: String,
+        required: [true, `Vul asltublieft het adres in.`]
+    },
+    stad: {
+        type: String,
+        required: [true, `Vul asltublieft de stadsnaam in.`]
+    },
+    favorited: {
+        type: Boolean,
+        default: false
+    },
+    foto: {
+        type: String,
+        default: true
+    }
+},{
+    collection: 'houses'
+}, {
+    toJSON: {
+        virtuals: true
+    }
+});
+~~~
+
 ### Sources
 * [Very helpfull stackoverflow topic about serialize and deserialize](https://stackoverflow.com/questions/27637609/understanding-passport-serialize-deserialize)
 * [Passport documentation](https://www.passportjs.org/docs/)
