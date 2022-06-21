@@ -19,4 +19,4 @@
 * [Zaid topic](https://github.com/Michelwas97/Housing-match/wiki/Zaid-topic)
 * [Michel Topic](https://github.com/Michelwas97/Housing-match/wiki/Michel-Topic)
 ## Meta
-* [:receipt: Resources](https://github.com/Michelwas97/Restaurant-picker/wiki/Resources)
+* [:receipt: Resources](https://github.com/Michelwas97/Housing-match/wiki/Resources)
