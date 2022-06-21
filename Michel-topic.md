@@ -141,6 +141,8 @@ await User.create ({
 * [Passport documentation](https://www.passportjs.org/docs/)
 * [Youtube tutorial](https://www.youtube.com/watch?v=mAOxWf36YLo&t=545s)
 * [Stackoverflow explanation curly braces in require](https://stackoverflow.com/questions/38660022/curly-brackets-braces-in-node-js-require-statement)
+* [Mongoose schema's](https://mongoosejs.com/docs/guide.html#definition)
+* [Mongoose models](https://mongoosejs.com/docs/guide.html#models)
 
 
 
