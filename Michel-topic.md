@@ -118,7 +118,23 @@ const houseSchema = new Schema({
     }
 });
 ~~~
-Na het uitdenken en schrijven van de ```Schema's``` moeten deze geëxporteerd worden afhankelijk van hoeveel schema's er zijn moet er met een ```,```  de schemas gescheiden worden zoals: ```module.exports = { User, House }```. Na het exporteren van de schema's moeten deze daar waar zij gebruikt gaan worden gerequired worden met brackets ```const { House } = require("../models/schemas");```, het nut van deze brackets zijn dat je de functies zonder dot notatie los kan aanroepen.
+Na het uitdenken en schrijven van de ```Schema's``` moeten deze geëxporteerd worden. Afhankelijk van hoeveel schema's er zijn moet er met een ```,```  de schemas gescheiden worden bijvoorbeeld: ```module.exports = { User, House }```. Na het exporteren van de schema's moeten deze daar waar zij gebruikt gaan worden gerequired worden met brackets ```const { User } = require("../models/schemas");```, het nut van deze brackets zijn dat je de functies zonder dot notatie los kan aanroepen. Tot slot kan je door User aan te roepen door de database navigeren bijvoorbeeld:
+### controleren of er al een user in de database bestaat
+~~~
+const duplicate = await User.findOne({username: username}).exec();
+    if (duplicate) return res.status(409); //Conflict
+~~~
+### en vervolgens daadwerkelijk de user creëren
+~~~
+await User.create ({
+    'username': username,
+    'password': hasedPwd,
+    preferences: {
+        stad: null,
+        budget: null
+    }
+});
+~~~
 
 ### Sources
 * [Stackoverflow explanation serialize and deserialize](https://stackoverflow.com/questions/27637609/understanding-passport-serialize-deserialize)
