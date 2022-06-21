@@ -6,15 +6,32 @@ For the housing match we need to be able to store several kinds of data into a d
 MongoDB is a free to use, document-oriented NoSQL database that stores data in JSON-like documents. MongoDB is not a relational database, it does not have a schema defined beforehand. This means it doesn't matter how you create your documents. Downside to this fact is that there are no relations that we can use to connect users to each other when one likes the other, Therefore we have to fake that the one liking a student is actually connected to the liked person.
 
 ## The database structure
-There is one cluster with one collection which holds all information needed to find and filter a house.
+There is one cluster with two collections: a user collection and a houses collection. The user collection holds all the accounts that are made, and what preferences they have. The house collection holds all the info about the houses, and their photos. 
+
+**House collection**
 ~~~
 {
   "_id": {
     "$oid": "ObjectID"
   },
   "prijs": number,
-  "education": "string",
+  "naam": "string",
   "stad": "string"
   "favorited": boolean
+}
+~~~
+
+**User collection**
+~~~
+{
+  "_id": {
+    "$oid": "ObjectID"
+  },
+  "username": string,
+  "password": "string",
+  "preferences": "object"
+      "stad": "string"
+      "budget": "int32"
+  
 }
 ~~~
