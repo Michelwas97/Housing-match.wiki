@@ -1,4 +1,4 @@
-# Passport & remodeling the database and backend to mongoose & using password hashing
+# Passport & remodeling the database and backend to mongoose & using password hashing :computer:
 ## Passport
 Voor de logica van de app wilde ik ervoor zorgen dat er gebruikers aangemaakt kunnen worden met voorkeuren om vervolgens huizen te filtreren op basis van deze voorkeuren. Om dit mogelijk te maken heb ik door middel van passport en express session een register en login systeem gecreëerd. Om er voor te zorgen dat de applicatie altijd een zelfde structuur data behoud heb ik ook de database gemodeleerd.
 
