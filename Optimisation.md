@@ -16,3 +16,11 @@ Lazy loading wordt toegepast op elke pagina, omdat elke pagina afbeeldingen beva
 
 
 Door: Chelsey.
+
+## Sources
+
+
+https://www.imperva.com/learn/performance/lazy-loading/#:~:text=Lazy%20loading%20is%20the%20practice,performance%20and%20save%20system%20resources. 
+
+https://css-tricks.com/preventing-content-reflow-from-lazy-loaded-images/
+
