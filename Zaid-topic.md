@@ -29,7 +29,7 @@ If you click on one of your requests, you can check if the response header inclu
 <img width="1360" alt="Schermafbeelding 2022-06-21 om 02 08 41" src="https://user-images.githubusercontent.com/70577787/174691230-67783852-2ac7-4ac6-9365-8362a241338c.png">
 
 ## What does it do?
-The compression module doesn't compress any media files, like images. It only compresses the HTML and CSS. In the screenshots you can see the results of the compression by comparing the file sizes. 
+The compression module doesn't compress any media files, like images. It only compresses the HTML and CSS. In the screenshots you can see the results of the compression by comparing the file sizes.
 
 ### Before compression
 <img width="1354" alt="Schermafbeelding 2022-06-21 om 02 03 33" src="https://user-images.githubusercontent.com/70577787/174690806-6b37ffe2-db9d-4d86-96fe-bbda4011f165.png">
@@ -39,5 +39,8 @@ The compression module doesn't compress any media files, like images. It only co
 <img width="1358" alt="Schermafbeelding 2022-06-21 om 02 06 05" src="https://user-images.githubusercontent.com/70577787/174690955-d6b6150b-9b29-4a67-b35d-be23bbb9ef32.png">
 <img width="1359" alt="Schermafbeelding 2022-06-21 om 02 06 28" src="https://user-images.githubusercontent.com/70577787/174690979-3420c934-1d5f-4cbd-acbe-e2cb82cfe0fe.png">
 
+## Conclusion 
+
+This is a very nice optimization and I'm quite surprised that even though the file sizes are already tiny, they shrunk even further. This is honestly very impressive, but I don't see a lot the benefit of compressing files that are already this tiny. This would be more beneficial  if our project had larger files. 
 
 
